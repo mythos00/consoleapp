@@ -1,0 +1,12 @@
+2026-11-28 12:36 | Add Event | Error: Invalid date format
+2026-11-28 12:37 | Add Event | Success
+2026-11-28 12:37 | List Events | Success: 1 event(s)
+2026-11-28 12:37 | List Events | Success: 1 event(s)
+2026-11-28 12:37 | List Events | Success: 1 event(s)
+2026-11-28 12:37 | List Events | Success: 1 event(s)
+2026-11-28 12:37 | Exit | Success
+2026-11-28 12:37 | List Events | Success: 0 event(s)
+2026-11-28 12:38 | Add Event | Error: Tədbirin tarixi keçmiş tarix ola bilməz.
+2026-11-28 12:38 | Add Event | Success
+2026-11-28 12:38 | List Events | Success: 1 event(s)
+2026-11-28 12:38 | Find Event | Success
